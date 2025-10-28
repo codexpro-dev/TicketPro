@@ -2,7 +2,7 @@
 
 [![Netlify Status](https://img.shields.io/badge/deployed-on-Netlify-brightgreen)](https://ogaticket.netlify.app/)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20App-blue)](https://ogaticket.netlify.app/)
-[![GitHub Repository](https://imgshields.io/badge/GitHub-Repository-darkgray)](https://github.com/codexpro-dev/TicketPro.git)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-darkgray)](https://github.com/codexpro-dev/TicketPro.git)
 
 **TicketPro** is a modern, responsive **web application** designed for streamlined **event and support ticket management**. It features a multi-role user system with secure authentication, providing a powerful dashboard for quick insights and a complete **CRUD-based ticket management** system. Administrators maintain full control over all tickets, while standard users can efficiently track and manage their own submissions.
 
@@ -48,20 +48,14 @@ Experience the application and its features:
 
 To run TicketPro locally, follow these simple steps:
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/codexpro-dev/TicketPro.git
+ Clone the Repository:
+```Bash
+### 1. Install Dependencies
+git clone [https://github.com/codexpro-dev/TicketPro.git](https://github.com/codexpro-dev/TicketPro.git)
 cd TicketPro
 
-### 2. Install Dependencies
-```bash
-npm install
-
-### 3. Run the Development Server
-```bash
+### 2. Run the Development Server
 npm run dev
 
-4. Access the Application
-Open your web browser and navigate to: http://localhost:5173
-
----
+### 3. Access the Application 
+Open your web browser and navigate to: 'http://localhost:5173'
