@@ -23,7 +23,7 @@ export default function Dashboard() {
   function handleLogout() {
     clearSession();
     showToast("✅ Logged out successfully", "success");
-    navigate("/auth/login", { replace: true });
+    navigate("/landing", { replace: true });
   }
 
   const handleTicketsClick = () => {

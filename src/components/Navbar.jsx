@@ -10,6 +10,11 @@ export default function Navbar() {
 
   const handleLogout = () => {
     clearSession();
+    navigate("/landing");
+  };
+
+  const handleLogIn = () => {
+    clearSession();
     navigate("/auth/login");
   };
 
@@ -42,8 +47,8 @@ export default function Navbar() {
           <button onClick={handleTicketsClick} className="link-button">
             Tickets
           </button>
-          <button onClick={handleLogout} className="btn btn-outline small">
-            Logout
+          <button onClick={session ? handleLogout : handleLogIn} className="btn btn-outline small">
+            {session ? 'Logout' : 'Login'}
           </button>
         </div>
       </div>
